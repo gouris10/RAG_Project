@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain-huggingface
+faiss-cpu
+pdfplumber
+streamlit
+deep-translator
+sentence-transformers
